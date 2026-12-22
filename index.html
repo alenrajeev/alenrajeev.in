@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alen Rajeev</title>
+<meta name="claude:search" content="Personal website and online CV of Alen Rajeev, a full-stack developer working with .NET and CAD automation. Covers experience, skills, projects, education and contact, with an email address shown on a button click. Bold dark royal blue, navy and pink poster style with large 3D letters A and R that grow deeper as a career timeline slider moves. Also known as: resume, portfolio, AR.IN.">
+<meta name="description" content="Alen Rajeev, full-stack developer. .NET backends, Angular apps and CAD automation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#14248f;--navy:#070b30;--pink:#ffc4d6;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--blue);color:var(--white);font:17px/1.55 Archivo,"Arial",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:.25em}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3,.logo,output,.big{font-stretch:125%;font-weight:850;line-height:1.02;letter-spacing:-.02em}
+h1{font-size:clamp(46px,7.4vw,104px)}
+h2{font-size:clamp(34px,5vw,64px)}
+h3{font-size:clamp(23px,2.6vw,34px)}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+
+header{padding:14px max(5vw,18px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px}
+.logo{font-size:24px;text-decoration:none;margin-right:auto;padding:10px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{padding:10px 0;font-weight:650;text-decoration:none}
+@media(max-width:480px){nav{width:100%;justify-content:space-between;gap:0 8px}nav a{font-size:15px}}
+nav a:hover{text-decoration:underline}
+
+.hero{padding:clamp(12px,2vw,32px) max(5vw,18px) clamp(32px,4vw,56px)}
+.hero .in{display:grid;gap:24px 40px}
+.hero p{font-size:clamp(19px,1.9vw,24px);line-height:1.4;font-weight:500;max-width:30em;margin-top:22px}
+canvas{display:block;width:100%;height:clamp(250px,46vw,520px)}
+.time{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 24px;align-items:center;margin-top:8px}
+output{font-size:clamp(34px,4vw,52px);font-variant-numeric:tabular-nums}
+#said{grid-column:1/-1;margin:0;font-size:17px;min-height:3.1em}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(var(--white),var(--white)) center/100% 4px no-repeat;cursor:grab}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;background:var(--pink);border:4px solid var(--navy);border-radius:50%}
+input::-moz-range-thumb{width:26px;height:26px;background:var(--pink);border:4px solid var(--navy);border-radius:50%}
+@media(min-width:900px){
+ .hero .in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+ h1{font-size:clamp(60px,7.2vw,100px)}
+}
+
+#work{background:var(--white);color:var(--navy)}
+.job{display:grid;gap:14px 48px;padding-top:clamp(32px,4vw,56px)}
+.job+.job{margin-top:clamp(32px,4vw,56px);border-top:4px solid var(--navy)}
+.job span{display:block;margin-top:8px;font-weight:600}
+.job ul{padding:0;list-style:none;display:grid;gap:14px;font-size:18px;max-width:38em}
+@media(min-width:800px){.job{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+
+#projects{background:var(--pink);color:var(--navy)}
+#projects p{max-width:36em;margin-top:16px}
+#projects ul{list-style:none;padding:0;margin-top:36px}
+#projects li{border-top:4px solid var(--navy);padding:.4em 0 .5em;font-size:clamp(28px,5.4vw,72px);text-wrap:balance}
+
+#skills{background:var(--navy);color:var(--white)}
+#skills h3{color:var(--white);font-size:20px;letter-spacing:0;font-stretch:100%;font-weight:650;margin:40px 0 10px}
+.big{display:flex;flex-wrap:wrap;gap:.12em .55em}
+.l{font-size:clamp(42px,8.4vw,116px);color:var(--pink)}
+.m{font-size:clamp(30px,4.6vw,60px)}
+.s{font-size:clamp(18px,1.9vw,24px);font-stretch:100%;font-weight:600;letter-spacing:0;line-height:1.4;gap:.3em 1.4em}
+
+footer .in{display:grid;gap:40px}
+#contact{margin-top:clamp(16px,3vw,40px)}
+#mail{margin-top:22px;min-height:52px}
+#mail a{font-size:clamp(20px,4.4vw,52px);font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+footer .end{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;font-weight:650}
+footer .end>:first-child{margin-right:auto}
+button{font:inherit;font-weight:700;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--white);color:var(--navy);cursor:pointer}
+button:hover{background:var(--pink)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media print{
+ @page{size:A4;margin:14mm}
+ body,#work,#projects,#skills,footer{background:#fff!important;color:#000!important}
+ body{font-size:10.5pt;line-height:1.4}
+ header,.art,button,.top{display:none!important}
+ .band,.hero{padding:0 0 5mm}.hero .in{display:block}
+ h1{font-size:30pt}h2{font-size:15pt;border-bottom:1.5pt solid #000;padding-bottom:1mm}h3{font-size:12pt}
+ .hero p{font-size:11pt;margin-top:2mm}
+ .job{grid-template-columns:5fr 8fr;padding-top:3mm;break-inside:avoid;gap:0 8mm}
+ .job+.job{margin-top:3mm;border-top:.5pt solid #000}
+ .job ul{font-size:10.5pt;gap:1mm}
+ #projects p{margin-top:2mm}#projects ul{margin-top:1mm}
+ #projects li{font-size:11pt;border:0;padding:.5mm 0}
+ #skills h3{color:#000;font-size:10pt;margin:2mm 0 0}
+ .l,.m,.s{font-size:11pt;color:#000;gap:0 5mm;font-weight:600}
+ footer .in{gap:3mm}#contact{margin:0}#mail{margin-top:2mm;min-height:0}#mail a{font-size:11pt;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="#top">AR.IN</a>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="in">
+  <div>
+    <h1>Alen Rajeev</h1>
+    <p>Full-stack developer. I build .NET backends, take features from API to UI, and automate CAD work.</p>
+  </div>
+  <div class="art">
+    <canvas id="art" role="img" aria-label="The letters A and R as solid three-dimensional blocks. They get deeper as the year moves forward."></canvas>
+    <div class="time">
+      <output id="year" for="when">2026</output>
+      <input id="when" type="range" min="2017" max="2026" value="2026" step="1" aria-label="Career year">
+      <p id="said">Software engineer at Drawout, building .NET and Angular applications.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="work" class="band"><div class="in">
+  <h2>Work</h2>
+  <article class="job">
+    <div><h3>Software Engineer, Drawout</h3><span>April 2022 to present</span></div>
+    <ul>
+      <li>Core developer on the Drawout App, owning features end to end, from API to UI.</li>
+      <li>Architect and build scalable .NET Core and Angular applications integrated with cloud platforms.</li>
+      <li>Design microservices-based solutions that keep systems modular and resilient.</li>
+      <li>Optimised CI/CD pipelines, cutting deployment time and making releases more efficient.</li>
+      <li>Estimate, plan and carry out software releases.</li>
+      <li>Mentor junior developers day to day, review code and set best practices.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <div><h3>Trainee Inspection Engineer, AG Engineers</h3><span>July 2021 to April 2022</span></div>
+    <ul>
+      <li>Ultrasonic thickness gauging.</li>
+      <li>Visual inspection.</li>
+      <li>Chemical plant safety training.</li>
+    </ul>
+  </article>
+</div></section>
+
+<section id="projects" class="band"><div class="in">
+  <h2>Projects</h2>
+  <p>Three systems I have worked on at Drawout.</p>
+  <ul>
+    <li class="big">CAD automation system</li>
+    <li class="big">Workforce and customer management system</li>
+    <li class="big">Electrical testing tool</li>
+  </ul>
+</div></section>
+
+<section id="skills" class="band"><div class="in">
+  <h2>Skills</h2>
+  <h3>Expert</h3>
+  <div class="big l"><span>.NET</span><span>SQL Server</span><span>MongoDB</span></div>
+  <h3>Intermediate</h3>
+  <div class="big m"><span>Angular</span><span>Python</span></div>
+  <h3>Also in the toolkit</h3>
+  <div class="big s"><span>C#</span><span>TypeScript</span><span>RESTful APIs</span><span>Entity Framework</span><span>LINQ</span><span>Azure</span><span>Azure DevOps</span><span>Docker</span><span>CI/CD</span><span>CAD tool integration</span><span>Agentic development</span></div>
+</div></section>
+</main>
+
+<footer id="education" class="band"><div class="in">
+  <h2>Education</h2>
+  <div>
+    <h3>Bachelor of Technology, Mechanical Engineering</h3>
+    <p style="margin-top:10px">APJ Abdul Kalam Technological University, India. 2017 to 2021.</p>
+  </div>
+  <div id="contact">
+    <h2>Contact</h2>
+    <p id="mail"><button id="show" type="button">Show email address</button></p>
+  </div>
+  <div class="end"><span>Alen Rajeev</span><span id="links" hidden></span><button id="pdf" type="button" hidden>Save as PDF</button><a class="top" href="#top">Back to top</a></div>
+</div></footer>
+
+<script>
+{
+// Contact links: add yours here and they appear in the footer.
+// Example: ["LinkedIn","https://www.linkedin.com/in/your-name"]
+// Do not put an email address here: see MAIL below.
+const LINKS=[];
+
+const $=id=>document.getElementById(id);
+if(LINKS.length){
+  $("links").hidden=false;$("links").style.cssText="display:flex;flex-wrap:wrap;gap:10px 28px";
+  for(const [t,u] of LINKS){const a=document.createElement("a");a.textContent=t;a.href=u;$("links").append(a)}
+}
+// The email address is stored scrambled, so it never appears in the page source.
+// It is put together only when a person clicks the button, or when the page is printed.
+const MAIL=[68,74,66,70,91,75,65,73,72,88,111,87,92,83,90,88,27,85,88,85];
+const reveal=()=>{
+  if(!$("show"))return;
+  const m=MAIL.map((c,i)=>String.fromCharCode(c^(37+i))).join(""),a=document.createElement("a");
+  a.href="mailto:"+m;a.textContent=m;$("mail").replaceChildren(a);return a;
+};
+$("show").addEventListener("click",e=>{if(e.isTrusted)reveal()?.focus()});
+addEventListener("beforeprint",reveal);
+
+if(self===top){$("pdf").hidden=false;$("pdf").onclick=()=>print()}
+
+// Letter outlines. Outer paths run clockwise, holes anticlockwise.
+const arc=(x,y,r,a,b)=>Array.from({length:61},(_,i)=>{const t=(a+(b-a)*i/60)*Math.PI/180;return[x+r*Math.cos(t),y+r*Math.sin(t)]});
+const shift=p=>p.map(([x,y])=>[x+110,y]);
+const letters=[
+ [[[0,120],[36,0],[64,0],[100,120],[70,120],[63,96],[37,96],[30,120]],[[50,44],[42,74],[58,74]]],
+ [shift([[0,0],[52,0],...arc(52,38,38,-90,68),[94,120],[61,120],[43,78],[30,78],[30,120],[0,120]]),shift([[30,26],[30,50],[50,50],...arc(50,38,12,90,-90)])]
+];
+const cv=$("art"),g=cv.getContext("2d"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const cur={d:still?1:.04,x:0,y:0},to={d:1,x:0,y:0};
+let busy=false;
+const trace=(paths,f)=>{g.beginPath();for(const p of paths){p.forEach((q,i)=>g[i?"lineTo":"moveTo"](...f(q)));g.closePath()}};
+
+function draw(){
+  const W=cv.clientWidth,H=cv.clientHeight,r=Math.min(devicePixelRatio||1,2);
+  if(!W)return;
+  if(cv.width!==Math.round(W*r)||cv.height!==Math.round(H*r)){cv.width=Math.round(W*r);cv.height=Math.round(H*r)}
+  g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,W,H);
+  const s=Math.min(W/318,H/204),ox=(W-318*s)/2+36*s,oy=(H-204*s)/2+62*s;
+  g.translate(ox,oy);g.scale(s,s);g.lineJoin="round";
+  const dx=(62+cur.x*14)*cur.d,dy=(-46+cur.y*10)*cur.d,N=Math.max(3,Math.ceil(Math.hypot(dx,dy)*s/7));
+  g.fillStyle="#0d1868";
+  for(let k=N;k>=0;k--)for(const l of letters){trace(l,([x,y])=>{const h=120-y;return[x-h*.3+dx*k/N,120+h*.14+dy*k/N]});g.fill("evenodd")}
+  for(let k=N;k>0;k--){
+    const a=k/N,b=(k-1)/N;
+    for(const l of letters)for(const p of l)p.forEach((u,i)=>{
+      const v=p[(i+1)%p.length],ex=v[0]-u[0],ey=v[1]-u[1],n=Math.hypot(ex,ey);
+      if(n<.01||ey*dx-ex*dy<=0)return;
+      const t=Math.max(0,ex/n),c=[[7,11,48],[255,184,208]],m=i=>Math.round(c[0][i]+(c[1][i]-c[0][i])*t);
+      g.fillStyle=g.strokeStyle=`rgb(${m(0)},${m(1)},${m(2)})`;g.lineWidth=.5;
+      g.beginPath();g.moveTo(u[0]+dx*a,u[1]+dy*a);g.lineTo(v[0]+dx*a,v[1]+dy*a);g.lineTo(v[0]+dx*b,v[1]+dy*b);g.lineTo(u[0]+dx*b,u[1]+dy*b);g.closePath();g.fill();g.stroke();
+    });
+  }
+  g.fillStyle="#fff";
+  for(const l of letters){trace(l,q=>q);g.fill("evenodd")}
+  // Dimension line showing the current depth
+  const X=210,Y=126;g.strokeStyle="#fff";g.lineWidth=1;
+  g.beginPath();g.moveTo(X,Y);g.lineTo(X+dx,Y+dy);
+  for(const [x,y] of [[X,Y],[X+dx,Y+dy]]){g.moveTo(x-4,y-3);g.lineTo(x+5,y+3.5)}
+  g.stroke();
+}
+function step(){
+  let left=0;
+  for(const k in cur){const e=to[k]-cur[k];cur[k]+=still?e:e*.09;left+=Math.abs(to[k]-cur[k])}
+  draw();
+  if(left>.002)requestAnimationFrame(step);else busy=false;
+}
+const go=()=>{if(!busy){busy=true;requestAnimationFrame(step)}};
+
+const say=y=>y<2021?"Studying mechanical engineering at APJ Abdul Kalam Technological University."
+ :y<2022?"Degree finished. Trainee inspection engineer at AG Engineers."
+ :y<2023?"The move into software: joined Drawout in April."
+ :"Software engineer at Drawout, building .NET and Angular applications.";
+const when=$("when"),now=Math.max(2026,new Date().getFullYear());
+when.max=now;when.value=now;
+const set=()=>{const y=+when.value;$("year").textContent=y;$("said").textContent=say(y);to.d=.04+.96*(y-2017)/(now-2017);go()};
+when.addEventListener("input",set);
+cv.addEventListener("pointermove",e=>{if(still)return;const b=cv.getBoundingClientRect();to.x=(e.clientX-b.left)/b.width*2-1;to.y=(e.clientY-b.top)/b.height*2-1;go()});
+cv.addEventListener("pointerleave",()=>{to.x=to.y=0;go()});
+const ro=new ResizeObserver(draw);ro.observe(cv);
+set();
+}
+</script>
+</body>
+</html>
